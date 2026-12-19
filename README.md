@@ -1,14 +1,20 @@
-# Hi, I'm Aryan 👋
+![Aryan Kaul — Computer Science student and builder](https://capsule-render.vercel.app/api?type=waving&color=0:20123A,50:5524A8,100:0E7490&height=190&section=header&text=Aryan%20Kaul&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Builder&descAlignY=60&descSize=17)
 
-I'm a Computer Science student interested in turning ideas into practical applications. Explore my projects below or visit my [portfolio](https://aryankaul.netlify.app/).
+**Turning ideas into practical applications.** I'm a Computer Science student building across native tools, AI-assisted search and the web.
 
-## Selected projects
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE%20MY%20WORK-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aryankaul.netlify.app/)
 
-- [Kestrel](https://github.com/RajmaPlAyZ/Kestrel) — A native Windows workbench with an editor, terminal and agent sessions.
-- [DeepFetchAI](https://github.com/RajmaPlAyZ/DeepFetchAI) — AI-assisted document search and analysis with a Next.js frontend.
-- [CoderNautics](https://github.com/RajmaPlAyZ/CoderNautics) — A collaborative Q&A platform for coders.
+## Selected work
+
+| Project | What it does | Focus |
+| :--- | :--- | :--- |
+| [Kestrel](https://github.com/RajmaPlAyZ/Kestrel) | Native Windows workbench with an editor, terminal and agent sessions | Desktop |
+| [DeepFetchAI](https://github.com/RajmaPlAyZ/DeepFetchAI) | AI-assisted document search and analysis with a Next.js frontend | AI + web |
+| [CoderNautics](https://github.com/RajmaPlAyZ/CoderNautics) | Collaborative Q&A platform for coders | Community |
 
 ## Tools & languages
+
+![JavaScript, TypeScript, Next.js, HTML, CSS, Python, C, C++, Java and AWS](https://skillicons.dev/icons?i=js,ts,nextjs,html,css,python,c,cpp,java,aws&perline=10)
 
 JavaScript · TypeScript · Next.js · HTML & CSS · Python · C · C++ · Java · AWS
 
@@ -30,11 +36,3 @@ JavaScript · TypeScript · Next.js · HTML & CSS · Python · C · C++ · Java 
 </div>
 
 
-###
-
-<br clear="both">
-
-<img src="https://github.com/RajmaPlAyZ/RajmaPlAyZ/blob/c7982346dd687e4cdfe01631918d0a5608920cfe/snake.svg" alt="Snake" />
-
-
-###
