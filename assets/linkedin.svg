@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 32" width="342" height="96" role="img" aria-labelledby="title">
+<title id="title">LinkedIn</title>
+
+<defs><clipPath id="edge"><rect width="114" height="32" rx="6"/></clipPath></defs>
+<g clip-path="url(#edge)" shape-rendering="crispEdges">
+<g><path fill="#251e49" d="M0 0h114v7H0zM0 7h10v4H0zM14 7h100v4H14zM0 11h114v2H0zM26 13h88v2H26zM0 13h10v10H0zM14 13h2v10H14zM20 15h4v8H20zM28 15h86v8H28zM0 23h114v7H0z"/>
+<path fill="#ffb874" d="M10 7h4v4H10zM16 13h10v2H16zM10 13h4v10H10zM16 15h4v8H16zM24 15h4v8H24z"/>
+<path fill="#8b5383" d="M0 30h114v2H0z"/>
+</g>
+<text x="36" y="21" fill="#fff5df" font-family="Consolas,monospace" font-size="14" font-weight="bold">LinkedIn</text></g></svg>

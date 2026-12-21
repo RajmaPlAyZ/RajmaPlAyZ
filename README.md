@@ -1,38 +1,160 @@
-![Aryan Kaul — Computer Science student and builder](https://capsule-render.vercel.app/api?type=waving&color=0:20123A,50:5524A8,100:0E7490&height=190&section=header&text=Aryan%20Kaul&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Builder&descAlignY=60&descSize=17)
+<p align="center">
+  <img src="./assets/crossing.svg" width="100%" alt="Aryan Kaul — Software, AI and cloud. A train crosses a mountain lake at sunset.">
+</p>
 
-**Turning ideas into practical applications.** I'm a Computer Science student building across native tools, AI-assisted search and the web.
+<p align="center">
+  <a href="https://aryankaul-portfolio.netlify.app/"><img src="./assets/portfolio.svg" height="27" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/aryan-kaul-83a857253/"><img src="./assets/linkedin.svg" height="27" alt="LinkedIn"></a>
+  <a href="mailto:work.aryankaul@gmail.com"><img src="./assets/email.svg" height="27" alt="Email Aryan"></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE%20MY%20WORK-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aryankaul.netlify.app/)
+## About me
 
-## Selected work
+I’m **Aryan Kaul**, a Computer Science student at **Amity University, Greater Noida**. I build native developer tools, full-stack web apps and machine learning projects. I’m especially interested in how teams take a model from a notebook into production.
 
-| Project | What it does | Focus |
-| :--- | :--- | :--- |
-| [Kestrel](https://github.com/RajmaPlAyZ/Kestrel) | Native Windows workbench with an editor, terminal and agent sessions | Desktop |
-| [DeepFetchAI](https://github.com/RajmaPlAyZ/DeepFetchAI) | AI-assisted document search and analysis with a Next.js frontend | AI + web |
-| [CoderNautics](https://github.com/RajmaPlAyZ/CoderNautics) | Collaborative Q&A platform for coders | Community |
+I founded **Avaris**, where I work as a software engineer. I’m also a **Google Gemini Student Ambassador** and a member of the **NVIDIA 6G Developer Program**. Outside engineering, I’m learning Japanese.
 
-## Tools & languages
+## Featured projects
 
-![JavaScript, TypeScript, Next.js, HTML, CSS, Python, C, C++, Java and AWS](https://skillicons.dev/icons?i=js,ts,nextjs,html,css,python,c,cpp,java,aws&perline=10)
+<p align="center">
+  <a href="https://github.com/RajmaPlAyZ/Kestrel"><img src="./assets/kestrel.svg" width="350" alt="Kestrel. Native Windows editor with split terminals and AI agents. Rust and Iced."></a>
+  <a href="https://github.com/RajmaPlAyZ/Zalen"><img src="./assets/zalen.svg" width="350" alt="Zalen. Find startup opportunities and pitch ideas. Next.js and Go."></a>
+  <a href="https://github.com/RajmaPlAyZ/MLRE-By-Aryan-"><img src="./assets/mlre.svg" width="350" alt="ML Resource Estimator. Compare training and hardware configurations. TypeScript and Next.js."></a>
+  <a href="https://github.com/RajmaPlAyZ/KhojoDrone-CyberWave"><img src="./assets/khoj.svg" width="350" alt="Khoj-o-Drone. Replay simulated search and rescue flights. Python and Cyberwave."></a>
+</p>
 
-JavaScript · TypeScript · Next.js · HTML & CSS · Python · C · C++ · Java · AWS
+<details>
+<summary><b>Want to contribute? Pick a project to try.</b></summary>
 
-## Connect
+- **Kestrel** / [Build on Windows](https://github.com/RajmaPlAyZ/Kestrel#building-from-source) and try switching focus between the editor and split terminals. See the [contribution guide](https://github.com/RajmaPlAyZ/Kestrel/blob/main/CONTRIBUTING.md) before opening a pull request.
+- **Zalen** / Try the [live demo](https://zalen.vercel.app/) on a phone. Compare what you see with the [UI checks](https://github.com/RajmaPlAyZ/Zalen/blob/main/docs/UI-CHECKS.md).
+- **ML Resource Estimator** / Run a [test case](https://github.com/RajmaPlAyZ/MLRE-By-Aryan-/blob/main/docs/TEST_CASES.md) in the [estimator](https://mlre-by-aryan.vercel.app/). Include your model and hardware settings when reporting a discrepancy.
+- **Khoj-o-Drone** / [Run the offline mission](https://github.com/RajmaPlAyZ/KhojoDrone-CyberWave#run-offline-no-cyberwave-needed) with seed 7. Share the seed and map if you find a route worth investigating.
 
-<div align="left">
-  <a href="https://www.instagram.com/speedyycodes" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo" />
-  </a>
-  <a href="https://discord.com/ukF58KA3" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo" />
-  </a>
-  <a href="mailto:aryankaul178@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-  <a href="https://www.linkedin.com/in/aryan-kaul-83a857253" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-</div>
+</details>
 
+I’ve also built [DeepFetch AI](https://github.com/RajmaPlAyZ/DeepFetchAI) for document search and [CoderNautics](https://github.com/RajmaPlAyZ/CoderNautics) for programming questions and answers.
+
+## Microsoft certifications
+
+<a href="https://learn.microsoft.com/api/credentials/share/en-in/AryanKaul-9323/2E9ADBB0BCFD9B88?sharingId=D09EBDC39FEE55D1"><img src="./assets/azure.svg" width="104" alt="AZ-900 credential"></a>
+
+**[Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-in/AryanKaul-9323/2E9ADBB0BCFD9B88?sharingId=D09EBDC39FEE55D1)**  
+[AZ-900: Microsoft Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) &nbsp; / &nbsp; November 2025
+
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/AryanKaul-9323/3B1C32143F0749BE?sharingId=D09EBDC39FEE55D1"><img src="./assets/mlops.svg" width="104" alt="AI-300 credential"></a>
+
+**[Microsoft Certified: Machine Learning Operations Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/AryanKaul-9323/3B1C32143F0749BE?sharingId=D09EBDC39FEE55D1)**  
+[AI-300: Operationalizing Machine Learning and Generative AI Solutions](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300) &nbsp; / &nbsp; June 2026
+
+<details>
+<summary><b>More credentials from Microsoft, HackerRank and LinkedIn Learning</b></summary>
+
+**Microsoft**  
+[AI Skills Fest 2026](https://www.credly.com/badges/7cfb033b-8636-41be-bf8b-2eb850b1ca9a/linked_in_profile)
+
+**HackerRank**  
+[Python Basics](https://www.hackerrank.com/certificates/804415e006a8) and [JavaScript Basic](https://www.hackerrank.com/certificates/a9a6334dbcbf)
+
+**LinkedIn Learning**
+
+- [Introduction to Artificial Intelligence](https://www.linkedin.com/learning/certificates/80d5cd4b19159ed69363c7c5bf5f91ea3390f122a3d287d5262d620fcbc92be6/)
+- [What Is Generative AI?](https://www.linkedin.com/learning/certificates/84deba0289f4723b0352532ccbb99dc8914460300a683a4fd7024316497c0fcd/)
+- [Ethics in the Age of Generative AI](https://www.linkedin.com/learning/certificates/e80cc1a93111381237cab5a087913d78179ce8d206cb1b29e429c3df9637fd31/)
+- [Microsoft 365 Copilot First Look](https://www.linkedin.com/learning/certificates/df814a5bdd2e812eec45096f11f40e3e995921794837e4ddf061f157a1b4ff21/)
+- [Streamlining Your Work with Microsoft Bing Chat](https://www.linkedin.com/learning/certificates/fbc85d88a12f6e067a483c0a2a4eeca9d74aa6adab4eeedf5cf29e6648e82f01/)
+- [Generative AI: The Evolution of Thoughtful Online Search](https://www.linkedin.com/learning/certificates/ac8792b1bd02b7c54e15ab843f60bd93aefe9a7547c2beda8fb4455fffa38f5e/)
+
+</details>
+
+## Tools and languages
+
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/tools-cloud-small.svg">
+  <img src="./assets/tools-cloud.svg" width="100%" alt="Cloud and infrastructure. Microsoft Azure, AWS, Google Cloud, Terraform, Ansible, Linux, Ubuntu, Red Hat, Bash, PowerShell.">
+</picture>
+
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/tools-port-small.svg">
+  <img src="./assets/tools-port.svg" width="100%" alt="Containers and continuous delivery. Docker, Kubernetes, OpenShift, NGINX, Cloudflare, Jenkins, GitHub Actions, GitLab, Git, GitHub.">
+</picture>
+
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/tools-data-small.svg">
+  <img src="./assets/tools-data.svg" width="100%" alt="Databases, messaging and monitoring. PostgreSQL, MySQL, MongoDB, Redis, SQLite, Kafka, RabbitMQ, Prometheus, Grafana, Elasticsearch.">
+</picture>
+
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/tools-code-small.svg">
+  <img src="./assets/tools-code.svg" width="100%" alt="Languages and markup. JavaScript, TypeScript, Python, Go, Rust, C, C++, Java, HTML5, CSS.">
+</picture>
+
+<picture>
+  <source media="(max-width: 760px)" srcset="./assets/tools-workshop-small.svg">
+  <img src="./assets/tools-workshop.svg" width="100%" alt="Frameworks and developer tools. React, Next.js, Node.js, Tailwind CSS, Flask, Prisma, Vite, Postman, VS Code, Visual Studio.">
+</picture>
+
+<details>
+<summary><b>Full tool list and engineering skills</b></summary>
+
+**Cloud and infrastructure**  
+Microsoft Azure, AWS, Google Cloud, Terraform, Ansible, Linux, Ubuntu, Red Hat, Bash, PowerShell.
+
+**Containers and continuous delivery**  
+Docker, Kubernetes, OpenShift, NGINX, Cloudflare, Jenkins, GitHub Actions, GitLab, Git, GitHub.
+
+**Databases, messaging and monitoring**  
+PostgreSQL, MySQL, MongoDB, Redis, SQLite, Kafka, RabbitMQ, Prometheus, Grafana, Elasticsearch.
+
+**Languages and markup**  
+JavaScript, TypeScript, Python, Go, Rust, C, C++, Java, HTML5, CSS.
+
+**Frameworks and developer tools**  
+React, Next.js, Node.js, Tailwind CSS, Flask, Prisma, Vite, Postman, VS Code, Visual Studio.
+
+**Software engineering**  
+I use React, Next.js and StyleX for front-end development, Go Fiber and Convex for web services, and Iced and wgpu for desktop apps.
+
+**Cloud and DevOps**  
+My infrastructure work covers Azure DevOps Services, Azure DevOps Server, Amazon Web Services (S3, IAM and EC2), backup management with Restic and production deployment.
+
+**Artificial intelligence and search**  
+Machine learning, machine learning operations (MLOps), generative AI, artificial intelligence for business, chatbots, search engine technology, Microsoft Search and Microsoft 365.
+
+**Research and teamwork**  
+Online research, computer ethics, problem solving, web engineering, teamwork, leadership and team management. Founding Avaris gave me experience in business ownership, startup leadership and launching a venture in the software industry.
+
+</details>
+
+## Research and recognition
+
+**[Malware Detection Using Machine Learning: A Comparative Study](https://ieeexplore.ieee.org/document/11756118)**  
+IEEE, July 2026. My research compares how machine learning methods identify malware as its patterns change.
+
+I’ve also received a **Best Research Paper Award**.
+
+## Education
+
+- **Bachelor of Technology in Computer Science** at Amity University, Greater Noida. Expected October 2028.
+- **Credit Link Program in Artificial Intelligence and Machine Learning** at the Indian Institute of Technology Guwahati. Completed February 2026.
+- **Diploma in Computer Science and Engineering** at Amity University, Greater Noida. Completed in 2025.
+
+<details>
+<summary><b>Engineering experience and community roles</b></summary>
+
+- **Avaris** / Founder and software engineer. I started Avaris in August 2025.
+- **Variyas Labs** / Software engineering intern. I worked with React, Next.js, Go, REST APIs, AWS and Restic.
+- **CodSoft** / Python programming intern.
+- **Google Student Ambassadors India** / Gemini Student Ambassador.
+- **NVIDIA** / 6G Developer Program member.
+- **SmartED Innovations** / Campus Ambassador.
+- **IEEE at Amity** / Student Chapter Webmaster and Industry Applications Society Student Ambassador.
+
+</details>
+
+## Let’s work together
+
+I’d love to hear from developers working on native tools, cloud infrastructure or machine learning. [Browse my repositories](https://github.com/RajmaPlAyZ?tab=repositories), open an issue with a reproducible example, or [email me](mailto:work.aryankaul@gmail.com).
+
+<img src="./assets/station.svg" width="100%" alt="">
 

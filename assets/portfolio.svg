@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122 32" width="366" height="96" role="img" aria-labelledby="title">
+<title id="title">Portfolio</title>
+
+<defs><clipPath id="edge"><rect width="122" height="32" rx="6"/></clipPath></defs>
+<g clip-path="url(#edge)" shape-rendering="crispEdges">
+<g><path fill="#251e49" d="M0 0h122v7H0zM0 7h16v2H0zM22 7h100v2H22zM16 9h2v2H16zM20 9h2v2H20zM0 9h12v4H0zM14 11h4v2H14zM20 11h4v2H20zM26 9h96v4H26zM12 13h6v2H12zM20 13h6v2H20zM0 13h10v6H0zM12 17h6v2H12zM20 17h6v2H20zM28 13h94v6H28zM14 19h4v2H14zM20 19h4v2H20zM0 19h12v4H0zM16 21h2v2H16zM20 21h2v2H20zM26 19h96v4H26zM0 23h16v2H0zM22 23h100v2H22zM0 25h122v5H0z"/>
+<path fill="#ffb874" d="M16 7h6v2H16zM12 9h4v2H12zM22 9h4v2H22zM12 11h2v2H12zM24 11h2v2H24zM10 13h2v2H10zM18 9h2v6H18zM26 13h2v2H26zM10 15h18v2H10zM10 17h2v2H10zM26 17h2v2H26zM12 19h2v2H12zM24 19h2v2H24zM12 21h4v2H12zM18 17h2v6H18zM22 21h4v2H22zM16 23h6v2H16z"/>
+<path fill="#8b5383" d="M0 30h122v2H0z"/>
+</g>
+<text x="36" y="21" fill="#fff5df" font-family="Consolas,monospace" font-size="14" font-weight="bold">Portfolio</text></g></svg>

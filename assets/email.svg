@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 32" width="258" height="96" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+
+<defs><clipPath id="edge"><rect width="86" height="32" rx="6"/></clipPath></defs>
+<g clip-path="url(#edge)" shape-rendering="crispEdges">
+<g><path fill="#251e49" d="M0 0h86v9H0zM14 11h10v2H14zM12 13h2v2H12zM16 13h6v2H16zM24 13h2v2H24zM12 15h4v2H12zM18 15h2v2H18zM22 15h4v2H22zM12 17h6v2H12zM20 17h6v2H20zM12 19h14v2H12zM0 9h10v14H0zM28 9h58v14H28zM0 23h86v7H0z"/>
+<path fill="#ffb874" d="M10 9h18v2H10zM10 11h4v2H10zM24 11h4v2H24zM14 13h2v2H14zM22 13h2v2H22zM16 15h2v2H16zM20 15h2v2H20zM18 17h2v2H18zM10 13h2v8H10zM26 13h2v8H26zM10 21h18v2H10z"/>
+<path fill="#8b5383" d="M0 30h86v2H0z"/>
+</g>
+<text x="36" y="21" fill="#fff5df" font-family="Consolas,monospace" font-size="14" font-weight="bold">Email</text></g></svg>
