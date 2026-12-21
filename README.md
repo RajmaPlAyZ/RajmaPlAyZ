@@ -37,18 +37,18 @@ I’ve also built [DeepFetch AI](https://github.com/RajmaPlAyZ/DeepFetchAI) for 
 
 ## Microsoft certifications
 
-<a href="https://learn.microsoft.com/api/credentials/share/en-in/AryanKaul-9323/2E9ADBB0BCFD9B88?sharingId=D09EBDC39FEE55D1"><img src="./assets/azure.svg" width="104" alt="AZ-900 credential"></a>
-
-**[Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-in/AryanKaul-9323/2E9ADBB0BCFD9B88?sharingId=D09EBDC39FEE55D1)**  
-[AZ-900: Microsoft Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/) &nbsp; / &nbsp; November 2025
-
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/AryanKaul-9323/3B1C32143F0749BE?sharingId=D09EBDC39FEE55D1"><img src="./assets/mlops.svg" width="104" alt="AI-300 credential"></a>
-
-**[Microsoft Certified: Machine Learning Operations Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/AryanKaul-9323/3B1C32143F0749BE?sharingId=D09EBDC39FEE55D1)**  
-[AI-300: Operationalizing Machine Learning and Generative AI Solutions](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300) &nbsp; / &nbsp; June 2026
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-in/AryanKaul-9323/2E9ADBB0BCFD9B88?sharingId=D09EBDC39FEE55D1"><img src="./assets/azure.svg" width="350" alt="AZ-900 / Microsoft Certified: Azure Fundamentals / November 2025. Verify credential on Microsoft Learn."></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/AryanKaul-9323/3B1C32143F0749BE?sharingId=D09EBDC39FEE55D1"><img src="./assets/mlops.svg" width="350" alt="AI-300 / Microsoft Certified: Machine Learning Operations Engineer Associate / June 2026. Verify credential on Microsoft Learn."></a>
+</p>
 
 <details>
 <summary><b>More credentials from Microsoft, HackerRank and LinkedIn Learning</b></summary>
+
+**Microsoft exam guides**
+
+- [AZ-900: Microsoft Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/)
+- [AI-300: Operationalizing Machine Learning and Generative AI Solutions](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300)
 
 **Microsoft**  
 [AI Skills Fest 2026](https://www.credly.com/badges/7cfb033b-8636-41be-bf8b-2eb850b1ca9a/linked_in_profile)
