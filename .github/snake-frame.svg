@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="264" viewBox="-32 -80 912 264" role="img" aria-label="Animated contribution calendar">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#081e25"/><stop offset=".48" stop-color="#0c111e"/><stop offset="1" stop-color="#1e102c"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#70f5ce"/><stop offset=".48" stop-color="#88aaff"/><stop offset="1" stop-color="#e49cff"/>
+    </linearGradient>
+    <path id="spark" d="M-1-7h2v4h2v2h4v2H3v2H1v4h-2V3h-2V1h-4v-2h4v-2h2z"/>
+    <path id="corner" d="M0 18V8h4V4h4V0h18" fill="none" stroke="currentColor" stroke-width="2"/>
+    <g id="wing">
+      <use href="#spark" x="0" class="glint"/>
+      <path d="M12 0h234m9 0h12m5 0h4" stroke="currentColor" opacity=".6"/>
+      <path d="M288-4l4 4-4 4-4-4Z"/>
+      <use href="#spark" transform="translate(305 0) scale(.55)" class="glint"/>
+    </g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .glint{animation:twinkle 2.6s ease-in-out alternate infinite}
+      @keyframes twinkle{from{opacity:.35}to{opacity:1}}
+    }
+  </style>
+  <rect x="-30" y="-78" width="908" height="260" rx="16" fill="url(#sky)" stroke="url(#rim)" stroke-width="2"/>
+  <rect x="-23" y="-71" width="894" height="246" rx="11" fill="none" stroke="url(#rim)" opacity=".3"/>
+  <g color="#92ffda" fill="currentColor">
+    <use href="#corner" transform="translate(-22 -70)"/>
+    <use href="#corner" transform="translate(-22 174) scale(1 -1)"/>
+    <use href="#wing" transform="translate(320 -54) scale(-1 1)"/>
+  </g>
+  <g color="#e5acff" fill="currentColor">
+    <use href="#corner" transform="translate(870 -70) scale(-1 1)"/>
+    <use href="#corner" transform="translate(870 174) scale(-1 -1)"/>
+    <use href="#wing" transform="translate(528 -54)"/>
+  </g>
+  <text x="424" y="-48" text-anchor="middle" fill="#e4eaff" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="1">CONTRIBUTION TRAIL</text>
+  <!-- calendar -->
+</svg>
