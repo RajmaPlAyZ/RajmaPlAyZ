@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 
 QUERY = """query($user: String!, $cursor: String) {
   user(login: $user) {
-    contributionsCollection { contributionCalendar {
+    contributionsCollection { contributionYears contributionCalendar {
       totalContributions
       weeks { contributionDays { date contributionCount } }
     } }
@@ -20,28 +20,45 @@ QUERY = """query($user: String!, $cursor: String) {
 }"""
 
 
+def query(document, **variables):
+    payload = json.dumps({"query": document, "variables": variables}).encode()
+    request = Request("https://api.github.com/graphql", data=payload, headers={
+        "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+        "Content-Type": "application/json",
+    })
+    with urlopen(request, timeout=30) as response:
+        result = json.load(response)
+    if result.get("errors"):
+        raise RuntimeError(result["errors"][0]["message"])
+    return result["data"]["user"]
+
+
+def lifetime(user, years):
+    # Use whole calendar years so the rolling window is never counted twice.
+    fields = "".join(
+        f'year{y}: contributionsCollection(from:"{y}-01-01T00:00:00Z", to:"{y}-12-31T23:59:59Z")'
+        '{ contributionCalendar { totalContributions } }' for y in years
+    )
+    if not fields:
+        return 0
+    totals = query("query($user: String!) { user(login: $user) {" + fields + "} }", user=user)
+    return sum(totals[f"year{y}"]["contributionCalendar"]["totalContributions"] for y in years)
+
+
 def read_stats():
     variables = {"user": os.environ["GITHUB_REPOSITORY_OWNER"]}
     repos = []
     while True:
-        payload = json.dumps({"query": QUERY, "variables": variables}).encode()
-        request = Request("https://api.github.com/graphql", data=payload, headers={
-            "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
-            "Content-Type": "application/json",
-        })
-        with urlopen(request, timeout=30) as response:
-            result = json.load(response)
-        if result.get("errors"):
-            raise RuntimeError(result["errors"][0]["message"])
-        user = result["data"]["user"]
+        user = query(QUERY, **variables)
         page = user["repositories"]
         repos.extend(page["nodes"])
         if not page["pageInfo"]["hasNextPage"]:
-            return user["contributionsCollection"]["contributionCalendar"], repos
+            activity = user["contributionsCollection"]
+            return activity["contributionCalendar"], repos, lifetime(variables["user"], activity["contributionYears"])
         variables["cursor"] = page["pageInfo"]["endCursor"]
 
 
-def metrics(calendar, repos):
+def metrics(calendar, repos, all_time):
     counts = [d["contributionCount"] for w in calendar["weeks"] for d in w["contributionDays"]]
     if not counts or sum(counts) != calendar["totalContributions"]:
         raise ValueError("Incomplete contribution calendar")
@@ -49,7 +66,7 @@ def metrics(calendar, repos):
     original = [r for r in repos if not r["isFork"]]
     languages = {r["primaryLanguage"]["name"] for r in original if r["primaryLanguage"]}
     return {
-        "activity": {"total": sum(counts), "active": sum(map(bool, counts)), "streak": streak},
+        "activity": {"lifetime": all_time, "total": sum(counts), "active": sum(map(bool, counts)), "streak": streak},
         "repositories": {"total": len(repos), "original": len(original), "languages": len(languages)},
     }
 

@@ -38,7 +38,7 @@ I’ve also built [DeepFetch AI](https://github.com/RajmaPlAyZ/DeepFetchAI) for 
 ## GitHub stats
 
 <p align="center">
-  <a href="https://github.com/RajmaPlAyZ/RajmaPlAyZ/actions/workflows/profile-stats.yml"><img src="./assets/activity.svg" width="350" alt="Contributions, active days and longest streak in the last year. View refresh history."></a>
+  <a href="https://github.com/RajmaPlAyZ/RajmaPlAyZ/actions/workflows/profile-stats.yml"><img src="./assets/activity.svg" width="350" alt="All-time contributions, plus contributions, active days and longest streak in the last year. View refresh history."></a>
   <a href="https://github.com/RajmaPlAyZ?tab=repositories"><img src="./assets/repositories.svg" width="350" alt="Public repositories, non-fork repositories and distinct primary languages across non-forks"></a>
 </p>
 
