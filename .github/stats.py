@@ -2,13 +2,15 @@
 import json
 import os
 import re
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from itertools import groupby
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-QUERY = """query($user: String!, $cursor: String) {
+QUERY = """query($user: String!, $cursor: String, $start: DateTime!, $end: DateTime!) {
   user(login: $user) {
-    contributionsCollection { contributionYears contributionCalendar {
+    contributionsCollection(from: $start, to: $end) { contributionYears contributionCalendar {
       totalContributions
       weeks { contributionDays { date contributionCount } }
     } }
@@ -46,7 +48,11 @@ def lifetime(user, years):
 
 
 def read_stats():
-    variables = {"user": os.environ["GITHUB_REPOSITORY_OWNER"]}
+    # Match the profile's 53 Sunday-based columns, including today's India date.
+    today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+    start = today - timedelta(weeks=52, days=(today.weekday() + 1) % 7)
+    variables = {"user": os.environ["GITHUB_REPOSITORY_OWNER"],
+                 "start": f"{start}T00:00:00Z", "end": f"{today}T23:59:59Z"}
     repos = []
     while True:
         user = query(QUERY, **variables)
