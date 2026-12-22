@@ -42,6 +42,10 @@ I’ve also built [DeepFetch AI](https://github.com/RajmaPlAyZ/DeepFetchAI) for 
   <a href="https://github.com/RajmaPlAyZ?tab=repositories"><img src="./assets/repositories.svg" width="350" alt="Public repositories, non-fork repositories and distinct primary languages across non-forks"></a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RajmaPlAyZ/RajmaPlAyZ/output/snake.svg" width="100%" alt="A mint snake collects violet squares from my GitHub contribution calendar for the past year.">
+</p>
+
 ## Microsoft certifications
 
 <p align="center">
