@@ -92,7 +92,7 @@
 <text x="175" y="218" font-size="21">All-time contributions</text>
 <path d="M20 243H110M240 243H330M118 263V302M232 263V302" stroke="#1b6057"/>
 <text x="175" y="248" font-size="14" font-weight="500" fill="#5df3b9">In the last year</text>
-<text id="total" x="63" y="282" font-size="23" fill="#d5ffb0">194</text><text x="63" y="302" font-size="13" font-weight="500">Contributions</text>
-<text id="active" x="175" y="282" font-size="23" fill="#d5ffb0">48</text><text x="175" y="302" font-size="13" font-weight="500">Active days</text>
+<text id="total" x="63" y="282" font-size="23" fill="#d5ffb0">193</text><text x="63" y="302" font-size="13" font-weight="500">Contributions</text>
+<text id="active" x="175" y="282" font-size="23" fill="#d5ffb0">47</text><text x="175" y="302" font-size="13" font-weight="500">Active days</text>
 <text id="streak" x="287" y="282" font-size="23" fill="#d5ffb0">9</text><text x="287" y="302" font-size="12" font-weight="500">Best streak (days)</text>
 </g></g></svg>
